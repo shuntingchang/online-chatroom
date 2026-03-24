@@ -1,0 +1,163 @@
+.container {
+    display: flex;
+    flex-direction: column;
+    background-color: #ecf4fa; 
+    height: 100vh;
+}
+
+.sidebar {
+    flex: 1;
+    background-color: #ecf4fa;
+    overflow-y: auto;
+    padding: 10px;
+    height: 98vh;
+}
+
+.person {
+    background-color: #c3d8e4 !important;
+    margin-bottom: 8px;
+    width: 100%;
+}
+
+.scroll1 {
+    max-height: 90vh;
+    margin-bottom: 20px;
+    overflow-y: auto;
+}
+
+.bb {
+    display: flex;
+    justify-content: space-between; /* 讓按鈕在 footer 中平均分佈 */
+    align-items: center; /* 讓按鈕垂直居中 */
+}
+
+.bb-button {
+    flex: 2;
+    margin: 5px;
+}
+
+.bb-button:not(:last-child) {
+    margin-right: 10px; /* 设置除了最后一个按钮之外的右侧间距 */
+}
+
+.room-list {
+    display: flex;
+    flex-direction: column;
+    background-color: #ffffff;
+    gap: 5px;
+    height: 98vh;
+}
+
+.room-list button {
+    width: 100%;
+    text-align: left;
+    padding: 10px;
+    border: none;
+    background-color: #cde1f8;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    align-self: flex-end;
+}
+
+.room-list button:hover {
+    background-color: #ccc;
+}
+
+.room-list button.active {
+    background-color: #5da7e5;
+    color: #fff;
+}
+
+.chat-area {
+    flex: 3;
+    height: 95vh;
+    padding: 10px;
+    overflow-y: hidden; /* 隱藏 chat-area 的垂直滾動條 */
+}
+.room-header {
+    margin-bottom: 10px;
+    background-color: #5da7e5;
+    padding: 10px;
+    text-align: center; /* 文字置中 */
+    color: white; /* 白色文字 */
+}
+
+.search-input {
+    width: 100%;
+}
+
+.search-input input {
+    padding-left: 30px; /* 调整输入框中文本的左边距以容纳图标 */
+}
+
+.scroll2 {
+    font-family: 'Times New Roman', Times, serif;
+    height: 74vh;
+    overflow-y: auto;
+}
+
+.message {
+    display: flex;
+    justify-content: flex-start;
+    margin-bottom: 10px;
+    border-radius: 10px;
+}
+
+.message.right {
+    justify-content: flex-end;
+}
+
+.username {
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.message-chip {
+    margin-left: 10px;
+}
+
+.footer {
+    display: flex;
+    align-items: center;
+}
+
+.footer-input {
+    flex: 9; /* 佔 90% */
+    width: auto; /* 讓寬度根據內容自動調整 */
+}
+
+.footer-button {
+    flex: 1; /* 佔 10% */
+    width: auto; /* 讓寬度根據內容自動調整 */
+}
+
+
+@media (min-width: 768px) {
+    .container {
+        flex-direction: row;
+    }
+    .sidebar {
+        width: 300px;
+        max-width: 30%;
+    }
+    .chat-area {
+        flex: 1;
+        max-width: 70%;
+    }
+    .footer-input {
+        max-width: 60%;
+    }
+}
+
+.divider {
+    border-left: 1px solid #ccc;
+    height: 100%;
+}
+
+.space {
+    margin-bottom: 8px; /* 與下方元素的間距 */
+}
+
+button {
+    text-align: center;
+}
